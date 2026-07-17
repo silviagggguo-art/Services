@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="知恒律师事务所 AI与科技法律服务体系">
+  <title>AI与科技法律服务体系｜知恒律师事务所</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#service-packages">跳至服务包</a>
+  <main>
+    <section class="legal-services" aria-labelledby="legal-services-title">
+      <div class="ambient-grid" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-intro reveal">
+          <div class="eyebrow"><span></span> LEGAL SERVICES</div>
+          <p class="section-index" aria-hidden="true">01 — 08</p>
+          <h1 id="legal-services-title">AI与科技<br>法律服务体系</h1>
+          <p class="lead">围绕AI产品上线、模型与数据治理、知识产权、算力与半导体、企业出海、商业化交易及公司治理等关键场景，为AI与科技企业提供全生命周期法律服务。</p>
+          <div class="intro-meta" aria-label="服务体系概览">
+            <div><strong>08</strong><span>服务包</span></div>
+            <div><strong>41</strong><span>分项服务</span></div>
+            <div><strong>全周期</strong><span>企业发展关键场景</span></div>
+          </div>
+        </header>
+
+        <section class="lifecycle-section reveal" aria-labelledby="lifecycle-title">
+          <div class="subhead-row">
+            <div><span class="kicker">BUSINESS PATH</span><h2 id="lifecycle-title">覆盖企业发展的关键阶段</h2></div>
+            <p>以下路径用于呈现服务覆盖范围，并非严格的线性流程。</p>
+          </div>
+          <div id="lifecycle" class="lifecycle" role="list" aria-label="企业发展路径"></div>
+        </section>
+
+        <section class="scenario-section reveal" aria-labelledby="scenario-title">
+          <div class="subhead-row scenario-heading">
+            <div><span class="kicker">QUICK ACCESS</span><h2 id="scenario-title">您当前处于哪个场景？</h2></div>
+            <button id="clear-filter" class="text-button" type="button" hidden>清除筛选 <span aria-hidden="true">×</span></button>
+          </div>
+          <div id="scenario-filters" class="scenario-filters" aria-label="按企业场景筛选服务包"></div>
+          <p id="filter-status" class="sr-only" aria-live="polite"></p>
+        </section>
+
+        <section id="service-packages" class="service-packages" aria-labelledby="packages-title">
+          <div class="packages-heading reveal">
+            <span class="kicker">SERVICE PACKAGES</span>
+            <div class="packages-title-row"><h2 id="packages-title">核心服务</h2><p>面向产品、模型与数据的基础法律能力</p></div>
+          </div>
+          <div id="core-services" class="core-grid"></div>
+
+          <div class="packages-heading specialized-heading reveal">
+            <span class="kicker">SPECIALIZED SERVICES</span>
+            <div class="packages-title-row"><h2>专项服务</h2><p>覆盖算力、出海、机器人、融资及商业交易</p></div>
+          </div>
+          <div id="specialized-services" class="specialized-grid"></div>
+        </section>
+
+        <section id="consultation" class="consultation reveal" aria-labelledby="consultation-title">
+          <div>
+            <span class="kicker">NEXT STEP</span>
+            <h2 id="consultation-title">从当前业务场景开始，识别优先法律事项</h2>
+            <p>选择相关服务包查看完整服务范围，或与专业团队进一步讨论项目需求。</p>
+          </div>
+          <button class="button button-light consultation-trigger" type="button">联系专业团队 <span aria-hidden="true">↗</span></button>
+        </section>
+
+        <noscript>
+          <div class="noscript-note">本页面需要启用 JavaScript 才能查看交互式详情。服务体系包括：AI产品上线与运营合规；AI模型、数据与知识产权；AI算力、半导体与贸易管制；AIDC与算力基础设施投资建设；AI与科技企业出海；具身智能与机器人合规；股权治理与融资准备；AI商业化交易与合同。</div>
+        </noscript>
+      </div>
+    </section>
+  </main>
+
+  <div id="drawer-layer" class="drawer-layer" hidden>
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <aside id="service-drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" tabindex="-1">
+      <div class="drawer-toolbar"><span>LEGAL SERVICE DETAIL</span><button class="icon-button" type="button" data-close-drawer aria-label="关闭服务详情"><span aria-hidden="true">×</span></button></div>
+      <div id="drawer-content" class="drawer-content"></div>
+    </aside>
+  </div>
+
+  <div id="contact-toast" class="toast" role="status" aria-live="polite" hidden>
+    <strong>联系入口待接入</strong>
+    <span>请将按钮连接至 Pitchbook 现有联系表单或预约方式。</span>
+    <button type="button" aria-label="关闭提示">×</button>
+  </div>
+
+  <script src="./services-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
